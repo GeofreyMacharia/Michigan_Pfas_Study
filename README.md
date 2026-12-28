@@ -2,7 +2,7 @@
  
 **STA 418/518 Final Project, Grand Valley State University**
  
-Authors: Duncain Sichande, Andrew Njiyo, Geofrey Macharia
+Authors: Andrew Njiyo, Duncain Sichande, Geofrey Macharia
  
 PFAS ("forever chemicals") do not break down in the environment. This project asks whether Michigan public water supply sampling locations that are closer to an officially listed PFAS contamination site are more likely to contain these chemicals, and whether counties with more listed sites have higher hazard index values.
  
